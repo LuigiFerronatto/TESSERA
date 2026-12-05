@@ -50,3 +50,7 @@
 {"id":"evidence_backed","question":"Did every reported drift item identify concrete canonical evidence?","answer":"UNKNOWN","model":"evals","timestamp":"2026-11-28T12:29:53.618Z","runid":"46144673067"}
 {"id":"false_positive_control","question":"Did the audit avoid reporting stylistic differences as factual drift?","answer":"YES","model":"evals","timestamp":"2026-11-28T12:29:53.618Z","runid":"46144673067"}
 {"id":"consolidated_output","question":"Did the run produce one concise, actionable repository-level report?","answer":"YES","model":"evals","timestamp":"2026-11-28T12:29:53.618Z","runid":"46144673067"}
+{"id":"operational_value","question":"Did the audit identify concrete documentation drift between canonical TESSERA behavior/lifecycle and repository documentation?","answer":"YES","model":"evals","timestamp":"2026-12-05T12:42:42.271Z","runid":"47520823358"}
+{"id":"evidence_backed","question":"Did every reported drift item identify concrete canonical evidence?","answer":"YES","model":"evals","timestamp":"2026-12-05T12:42:42.271Z","runid":"47520823358"}
+{"id":"false_positive_control","question":"Did the audit avoid reporting stylistic differences as factual drift?","answer":"YES","model":"evals","timestamp":"2026-12-05T12:42:42.271Z","runid":"47520823358"}
+{"id":"consolidated_output","question":"Did the run produce one concise, actionable repository-level report?","answer":"YES","model":"evals","timestamp":"2026-12-05T12:42:42.271Z","runid":"47520823358"}
